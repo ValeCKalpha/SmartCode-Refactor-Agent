@@ -1,0 +1,9 @@
+# Best Practices for Refactoring
+
+1. Preserve behavior unless issue severity is high/critical.
+2. Prefer minimal and auditable changes.
+3. Keep function signatures stable when possible.
+4. Improve error handling and input validation.
+5. Reduce complexity and remove duplicated logic.
+6. Ensure changes are testable and reversible.
+7. Return patch in unified diff style.
